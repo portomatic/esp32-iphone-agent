@@ -57,7 +57,7 @@ jobs:
   ios:
     needs: changes
     if: needs.changes.outputs.ios == 'true'
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     timeout-minutes: 30
     strategy:
       fail-fast: false
